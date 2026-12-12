@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adnani's Shop | Canadian Retail & Brand Distribution Partner</title>
+    <meta name="description" content="Adnani's Shop (17083521 Canada Inc.) is a Canadian retail and multi-channel distribution partner committed to brand integrity, MAP compliance, and reliable inventory fulfillment.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#080d1a',
+                        },
+                        emerald: {
+                            600: '#059669',
+                            700: '#047857',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+    <!-- Top Corporate Notice Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
+            <span>Operated by <strong class="text-white font-medium">17083521 Canada Inc.</strong> • Federally Incorporated Canadian Retailer</span>
+            <span class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+                Accepting New Brand & Wholesale Partnerships for 2026
+            </span>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Company Logo & Name -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-navy-900 flex items-center justify-center text-white font-bold text-xl shadow-sm group-hover:bg-emerald-600 transition-colors">
+                        A
+                    </div>
+                    <div>
+                        <span class="block text-xl font-bold tracking-tight text-navy-900 leading-none">Adnani's Shop</span>
+                        <span class="block text-[11px] font-medium text-slate-500 tracking-wider uppercase mt-1">theadnanistore.ca • Retail & Distribution</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">About Us</a>
+                    <a href="#categories" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Categories</a>
+                    <a href="#partnerships" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Brand Partnerships</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Primary Header CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 rounded-lg shadow-sm transition-all">
+                        Partner With Us
+                    </a>
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-slate-600 hover:text-navy-900 hover:bg-slate-100 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">About Us</a>
+            <a href="#categories" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Categories</a>
+            <a href="#partnerships" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Brand Partnerships</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Contact</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-link block w-full text-center px-4 py-3 rounded-lg text-base font-semibold text-white bg-navy-900 hover:bg-navy-800">
+                    Partner With Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- Subtle Architectural Grid Background -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#94a3b8 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-emerald-600/20 blur-3xl pointer-events-none"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 lg:py-32">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-emerald-400 text-xs font-semibold tracking-wide uppercase mb-6">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                    Authorized Retail & Brand Distribution
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12] mb-6">
+                    Connecting Trusted Brands with Modern Consumers.
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-9 max-w-2xl">
+                    Adnani's Shop is a dedicated Canadian retail and multi-channel distribution partner committed to brand integrity, strict MAP compliance, and reliable inventory fulfillment across North America.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg shadow-md transition-all">
+                        Become a Brand Partner
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                    <a href="#partnerships" class="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-slate-200 bg-slate-800/70 hover:bg-slate-800 border border-slate-700 rounded-lg transition-all">
+                        Our Distribution Standards
+                    </a>
+                </div>
+            </div>
+
+            <!-- Trust Metrics Bar -->
+            <div class="mt-16 pt-10 border-t border-slate-800 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">100%</p>
+                    <p class="text-sm text-slate-400 mt-1">MAP Policy Adherence</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">Direct</p>
+                    <p class="text-sm text-slate-400 mt-1">Manufacturer & Brand Sourcing</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">Nationwide</p>
+                    <p class="text-sm text-slate-400 mt-1">Canadian Fulfillment Reach</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-white">Net / Prepaid</p>
+                    <p class="text-sm text-slate-400 mt-1">Flexible Purchasing Terms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 md:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-xs font-bold tracking-wider uppercase text-emerald-600">About Our Company</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 tracking-tight">
+                        A Long-Term Retail Partner Built on Brand Stewardship
+                    </h2>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                        Operated by <strong class="text-navy-900 font-semibold">17083521 Canada Inc.</strong> and headquartered in Moncton, New Brunswick, <strong class="text-navy-900 font-semibold">Adnani's Shop</strong> bridges the gap between established consumer brands and today's digital shoppers.
+                    </p>
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        Unlike transactional resellers, we operate as a strategic retail partner. We purchase inventory directly from brand owners and authorized master distributors, maintaining consistent stock levels across Canadian fulfillment networks so end consumers receive authentic products quickly—without cross-border delays or unexpected duties.
+                    </p>
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        Every partnership begins with mutual respect for brand equity: we sign and strictly honor Minimum Advertised Price (MAP) agreements, maintain accurate catalog presentation, and work collaboratively with brand managers on seasonal demand forecasting.
+                    </p>
+                </div>
+
+                <!-- Corporate Credentials Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 sm:p-8 shadow-sm">
+                        <h3 class="text-lg font-bold text-navy-900 mb-5 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                            Corporate Profile
+                        </h3>
+                        <dl class="space-y-4 text-sm">
+                            <div class="flex justify-between py-2.5 border-b border-slate-200">
+                                <dt class="text-slate-500">Official Domain</dt>
+                                <dd class="font-semibold text-navy-900 text-right">theadnanistore.ca</dd>
+                            </div>
+                            <div class="flex justify-between py-2.5 border-b border-slate-200">
+                                <dt class="text-slate-500">Jurisdiction</dt>
+                                <dd class="font-semibold text-navy-900 text-right">Federal Corporation (Canada)</dd>
+                            </div>
+                            <div class="flex justify-between py-2.5 border-b border-slate-200">
+                                <dt class="text-slate-500">Headquarters</dt>
+                                <dd class="font-semibold text-navy-900 text-right">Moncton, NB, Canada</dd>
+                            </div>
+                            <div class="flex justify-between py-2.5 border-b border-slate-200">
+                                <dt class="text-slate-500">Tax Status</dt>
+                                <dd class="font-semibold text-emerald-700 text-right">GST / HST Registered</dd>
+                            </div>
+                            <div class="flex justify-between pt-2">
+                                <dt class="text-slate-500">Business Model</dt>
+                                <dd class="font-semibold text-navy-900 text-right">B2C Multi-Channel Retail</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Product Categories Grid -->
+    <section id="categories" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center mb-14">
+                <span class="text-xs font-bold tracking-wider uppercase text-emerald-600">Curated Assortment</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 tracking-tight mt-2">
+                    Core Product Categories
+                </h2>
+                <p class="text-slate-600 mt-4 text-base sm:text-lg">
+                    We focus on high-demand, repeatable consumer categories where consistent stock availability and authentic brand presentation drive customer loyalty.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Category 1: Home & Kitchen -->
+                <div class="bg-white rounded-xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300 transition-all">
+                    <div class="w-12 h-12 rounded-lg bg-navy-900/5 text-navy-900 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Home & Kitchen</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Durable cookware accessories, home organization solutions, storage systems, and everyday household utilities built for modern living.
+                    </p>
+                </div>
+
+                <!-- Category 2: Health & Personal Care -->
+                <div class="bg-white rounded-xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300 transition-all">
+                    <div class="w-12 h-12 rounded-lg bg-emerald-600/10 text-emerald-700 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Health & Personal Care</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Trusted wellness products, grooming essentials, skincare staples, and personal hygiene items stored in climate-controlled facilities.
+                    </p>
+                </div>
+
+                <!-- Category 3: Everyday Essentials -->
+                <div class="bg-white rounded-xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300 transition-all">
+                    <div class="w-12 h-12 rounded-lg bg-navy-900/5 text-navy-900 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Everyday Essentials</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        High-turnover household consumables, eco-friendly cleaning supplies, and daily family necessities with steady year-round demand.
+                    </p>
+                </div>
+
+                <!-- Category 4: Lifestyle & Office -->
+                <div class="bg-white rounded-xl p-7 border border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300 transition-all">
+                    <div class="w-12 h-12 rounded-lg bg-emerald-600/10 text-emerald-700 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Lifestyle & Office</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Ergonomic workspace accessories, stationery, organizational tools, and practical lifestyle goods for home and professional environments.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Partner With Us (Brand Value Proposition) -->
+    <section id="partnerships" class="py-20 md:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-xs font-bold tracking-wider uppercase text-emerald-600">Brand Value Proposition</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 tracking-tight mt-2">
+                    Why Leading Brands Partner With Adnani's Shop
+                </h2>
+                <p class="text-slate-600 mt-4 text-base sm:text-lg">
+                    We protect your brand's pricing integrity and market reputation while expanding your reach across Canadian retail channels.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Pillar 1 -->
+                <div class="flex gap-5 p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Strict MAP Compliance</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Price erosion hurts everyone. We sign and strictly enforce your Minimum Advertised Price (MAP) policies across all online channels, preserving your margins and protecting your existing brick-and-mortar retail relationships.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="flex gap-5 p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Brand Protection & Listing Optimization</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            We represent your catalog with accuracy and polish—ensuring high-resolution brand imagery, compliant product descriptions, and clean UPC/GTIN mapping so consumers experience your brand as intended.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="flex gap-5 p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Reliable Purchasing & Forecasting</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            We place consistent, predictable wholesale purchase orders backed by sell-through data—preventing stockouts during peak seasons and simplifying production planning for your supply chain team.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="flex gap-5 p-6 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Dedicated Canadian Market Reach</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Based in Atlantic Canada with nationwide fulfillment capabilities, we provide domestic inventory positioning that delivers fast shipping across all Canadian provinces without cross-border friction.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Wholesale Inquiries Section -->
+    <section id="contact" class="py-20 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                
+                <!-- Left Column: Corporate & Purchasing Contact Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-xs font-bold tracking-wider uppercase text-emerald-600">Wholesale & Vendor Relations</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 tracking-tight mt-2">
+                            Initiate a Brand Partnership
+                        </h2>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Are you a brand owner, manufacturer, or authorized master distributor looking to expand your Canadian retail footprint? Contact our purchasing department to request our trade references and resale documentation.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900/5 text-navy-900 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Corporate Entity</p>
+                                <p class="text-base font-bold text-navy-900 mt-0.5">17083521 Canada Inc.</p>
+                                <p class="text-sm text-slate-600">DBA: Adnani's Shop</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900/5 text-navy-900 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Headquarters & Receiving</p>
+                                <p class="text-base font-semibold text-navy-900 mt-0.5">Moncton, NB, Canada</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Full commercial receiving address provided upon account setup</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-600/10 text-emerald-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Purchasing Department</p>
+                                <a href="mailto:support@theadnanistore.ca" class="text-base font-semibold text-emerald-700 hover:text-emerald-800 mt-0.5 block">
+                                    support@theadnanistore.ca
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900/5 text-navy-900 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Business Phone</p>
+                                <a href="tel:+19022133316" class="text-base font-semibold text-navy-900 hover:text-emerald-700 mt-0.5 block">
+                                    (902) 213-3316
+                                </a>
+                                <p class="text-xs text-slate-500 mt-0.5">Mon – Fri, 9:00 AM – 5:00 PM AST</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Brand & Supplier Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-2xl p-8 sm:p-10 border border-slate-200 shadow-sm">
+                        <h3 class="text-2xl font-bold text-navy-900 mb-2">Brand & Supplier Inquiry</h3>
+                        <p class="text-sm text-slate-600 mb-7">
+                            Submit your brand or distribution details below. Our purchasing team reviews all partnership inquiries within 1 business day.
+                        </p>
+
+                        <!-- Inquiry Form -->
+                        <form id="inquiry-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="contact-name" class="block text-sm font-medium text-slate-700 mb-1.5">Your Full Name *</label>
+                                    <input type="text" id="contact-name" name="name" required placeholder="Jane Doe"
+                                        class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label for="company-name" class="block text-sm font-medium text-slate-700 mb-1.5">Brand / Company Name *</label>
+                                    <input type="text" id="company-name" name="company" required placeholder="Acme Consumer Brands"
+                                        class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="work-email" class="block text-sm font-medium text-slate-700 mb-1.5">Work Email *</label>
+                                    <input type="email" id="work-email" name="email" required placeholder="jane@brandname.com"
+                                        class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label for="inquiry-type" class="block text-sm font-medium text-slate-700 mb-1.5">Organization Type</label>
+                                    <select id="inquiry-type" name="type"
+                                        class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all">
+                                        <option value="Brand Owner / Manufacturer">Brand Owner / Manufacturer</option>
+                                        <option value="Authorized Distributor">Authorized Master Distributor</option>
+                                        <option value="Brand Agency / Rep">Brand Agency / Sales Representative</option>
+                                        <option value="Other Wholesale Inquiry">Other Wholesale Inquiry</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="website-url" class="block text-sm font-medium text-slate-700 mb-1.5">Brand Website URL</label>
+                                <input type="url" id="website-url" name="website" placeholder="https://www.yourbrand.com"
+                                    class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Partnership Details / Catalog Information *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Tell us about your product line, wholesale minimum order requirements, or MAP policies..."
+                                    class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent transition-all"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 bg-navy-900 hover:bg-navy-800 text-white font-semibold rounded-lg shadow-sm transition-all flex items-center justify-center gap-2">
+                                <span>Submit Partnership Inquiry</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Message State (Hidden by default) -->
+                        <div id="form-confirmation" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 p-6 text-center space-y-4">
+                            <div class="w-12 h-12 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-bold text-navy-900">Inquiry Prepared</h4>
+                            <p class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                                Thank you for reaching out to <strong class="text-navy-900">Adnani's Shop (17083521 Canada Inc.)</strong>. If your email client did not open automatically, you can send your inquiry directly to <a id="mailto-fallback-link" href="mailto:support@theadnanistore.ca" class="font-semibold text-emerald-700 underline">support@theadnanistore.ca</a>.
+                            </p>
+                            <div class="pt-2">
+                                <button id="reset-form-btn" type="button" class="text-sm font-semibold text-emerald-700 hover:text-emerald-800 underline">
+                                    Send another message
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-base">
+                            A
+                        </div>
+                        <span class="text-lg font-bold text-white tracking-tight">Adnani's Shop</span>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2 max-w-md">
+                        Operated by <span class="text-slate-200 font-medium">17083521 Canada Inc.</span> • Moncton, New Brunswick, Canada.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-xs text-slate-300">
+                        <a href="mailto:support@theadnanistore.ca" class="hover:text-emerald-400 transition-colors">support@theadnanistore.ca</a>
+                        <span class="text-slate-600">•</span>
+                        <a href="tel:+19022133316" class="hover:text-emerald-400 transition-colors">(902) 213-3316</a>
+                        <span class="text-slate-600">•</span>
+                        <span>theadnanistore.ca</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-base">
+                            A
+                        </div>
+                        <span class="text-lg font-bold text-white tracking-tight">Adnani's Shop</span>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2 max-w-md">
+                        Operated by <span class="text-slate-200 font-medium">17083521 Canada Inc.</span> • Moncton, New Brunswick, Canada. Dedicated retail & multi-channel brand distribution.
+                    </p>
+                </div>
+
+                <!-- Compliance / Registration Badges -->
+                <div class="flex flex-wrap gap-3">
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-medium text-slate-300">
+                        <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        Canadian Incorporated Entity
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-medium text-slate-300">
+                        <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        GST / HST Registered Retailer
+                    </span>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; 2026 17083521 Canada Inc. (Adnani's Shop). All rights reserved.</p>
+                <div class="flex items-center space-x-6">
+                    <a href="#about" class="hover:text-white transition-colors">About Us</a>
+                    <a href="#categories" class="hover:text-white transition-colors">Categories</a>
+                    <a href="#partnerships" class="hover:text-white transition-colors">Brand Partnerships</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Script for Mobile Navigation & Form Handling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Brand & Supplier Inquiry Form Handling
+            const inquiryForm = document.getElementById('inquiry-form');
+            const formConfirmation = document.getElementById('form-confirmation');
+            const resetFormBtn = document.getElementById('reset-form-btn');
+            const mailtoFallbackLink = document.getElementById('mailto-fallback-link');
+
+            if (inquiryForm && formConfirmation) {
+                inquiryForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    const name = document.getElementById('contact-name').value.trim();
+                    const company = document.getElementById('company-name').value.trim();
+                    const email = document.getElementById('work-email').value.trim();
+                    const type = document.getElementById('inquiry-type').value;
+                    const website = document.getElementById('website-url').value.trim();
+                    const message = document.getElementById('message').value.trim();
+
+                    const subject = encodeURIComponent(`Wholesale / Brand Partnership Inquiry: ${company}`);
+                    const body = encodeURIComponent(
+                        `Name: ${name}\n` +
+                        `Company / Brand: ${company}\n` +
+                        `Work Email: ${email}\n` +
+                        `Organization Type: ${type}\n` +
+                        `Website: ${website || 'N/A'}\n\n` +
+                        `Details:\n${message}`
+                    );
+
+                    const mailtoUrl = `mailto:support@theadnanistore.ca?subject=${subject}&body=${body}`;
+                    if (mailtoFallbackLink) {
+                        mailtoFallbackLink.href = mailtoUrl;
+                    }
+
+                    // Trigger user's email client with pre-filled details
+                    window.location.href = mailtoUrl;
+
+                    // Hide form and display confirmation card
+                    inquiryForm.classList.add('hidden');
+                    formConfirmation.classList.remove('hidden');
+                });
+            }
+
+            if (resetFormBtn && inquiryForm && formConfirmation) {
+                resetFormBtn.addEventListener('click', () => {
+                    inquiryForm.reset();
+                    formConfirmation.classList.add('hidden');
+                    inquiryForm.classList.remove('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
